@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 132" role="img" aria-labelledby="title desc">
+  <title id="title">JN Imports</title>
+  <desc id="desc">Logo elegante JN Imports em fonte serifada branca e dourada, com uma coroa.</desc>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd36a"/>
+      <stop offset=".55" stop-color="#f7a629"/>
+      <stop offset="1" stop-color="#d97913"/>
+    </linearGradient>
+  </defs>
+  <g aria-hidden="true">
+    <path d="M166 35 160 8l16 15 14-22 14 22 17-15-7 27z" fill="url(#gold)"/>
+    <path d="M166 38h48v5h-48z" fill="url(#gold)"/>
+    <path d="M170 31h40M168 35h44" stroke="#39230e" stroke-width="1.4" opacity=".55"/>
+    <circle cx="160" cy="7" r="2.5" fill="#ffe7a6"/><circle cx="190" cy="1.5" r="2.5" fill="#ffe7a6"/><circle cx="217" cy="7" r="2.5" fill="#ffe7a6"/>
+  </g>
+  <text x="190" y="91" text-anchor="middle" font-family="Bodoni MT, Didot, 'Bodoni 72', Georgia, 'Times New Roman', serif" font-size="51" font-weight="500" letter-spacing=".3">
+    <tspan fill="#f7f5f0">JN </tspan><tspan fill="url(#gold)">IMPORTS</tspan>
+  </text>
+  <path d="M57 101h266" stroke="#ee8b27" stroke-width="1" opacity=".8"/>
+  <text x="190" y="121" text-anchor="middle" fill="#ddd6cb" font-family="Georgia, 'Times New Roman', serif" font-size="10" letter-spacing="5.5">VARIEDADES • OFERTAS</text>
+</svg>
